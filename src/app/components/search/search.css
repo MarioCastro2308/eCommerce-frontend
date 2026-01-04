@@ -1,0 +1,35 @@
+.search-container {
+  max-width: 600px;
+}
+
+.input-group-text {
+  border-right: none;
+}
+
+.form-control:focus {
+  border-color: #dee2e6;
+  box-shadow: none;
+}
+
+.input-group:focus-within .input-group-text {
+  border-color: #86b7fe;
+}
+
+.input-group:focus-within .form-control {
+  border-color: #86b7fe;
+}
+
+.form-control::placeholder {
+  color: #adb5bd;
+}
+
+@media (max-width: 576px) {
+  .search-container {
+    max-width: 100%;
+  }
+
+  .btn {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+}

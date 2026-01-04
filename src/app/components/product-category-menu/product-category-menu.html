@@ -1,0 +1,21 @@
+<div class="menu-sidebar-content">
+  <nav class="navbar-sidebar">
+    <div class="sidebar-header px-3 py-3 border-bottom border-secondary">
+      <h6 class="text-white-50 text-uppercase mb-0 small fw-semibold">Categories</h6>
+    </div>
+    <ul class="list-unstyled navbar-list mb-0">
+      @for(category of productCategories(); track category.id){
+      <li class="nav-item">
+        <a
+          class="nav-link text-white d-flex align-items-center px-3 py-3"
+          [routerLink]="'products/category/' + category.id"
+          routerLinkActive="active-link"
+        >
+          <i class="fas fa-tag me-3 text-white-50"></i>
+          <span>{{ category.categoryName }}</span>
+        </a>
+      </li>
+      }
+    </ul>
+  </nav>
+</div>

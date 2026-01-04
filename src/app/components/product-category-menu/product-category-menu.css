@@ -1,0 +1,46 @@
+.menu-sidebar-content {
+  height: 100%;
+  overflow-y: auto;
+}
+
+.menu-sidebar-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.menu-sidebar-content::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.menu-sidebar-content::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.menu-sidebar-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-list .nav-link {
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.navbar-list .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-left-color: #0d6efd;
+  padding-left: 1.25rem;
+}
+
+.navbar-list .nav-link.active-link {
+  background-color: rgba(13, 110, 253, 0.2);
+  border-left-color: #0d6efd;
+  font-weight: 600;
+}
+
+.navbar-list .nav-link.active-link i {
+  color: #0d6efd !important;
+}
+
+.navbar-list .nav-item:not(:last-child) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}

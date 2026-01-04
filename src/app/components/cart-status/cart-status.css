@@ -1,0 +1,33 @@
+.cart-status a {
+  transition: transform 0.2s ease;
+  display: block;
+}
+
+.cart-status a:hover {
+  transform: scale(1.05);
+}
+
+.cart-icon-wrapper {
+  padding: 0.5rem;
+}
+
+.cart-icon-wrapper:hover i {
+  color: #0d6efd !important;
+  transition: color 0.3s ease;
+}
+
+.badge {
+  font-size: 0.65rem;
+  min-width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.4rem;
+}
+
+@media (max-width: 768px) {
+  .cart-icon-wrapper {
+    padding: 0.25rem;
+  }
+}

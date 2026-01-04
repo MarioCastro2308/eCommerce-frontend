@@ -1,0 +1,26 @@
+.product-image-wrapper {
+  background-color: #f8f9fa;
+  border-radius: 0.5rem;
+  padding: 2rem;
+  text-align: center;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image-wrapper img {
+  max-height: 500px;
+  object-fit: contain;
+  width: 100%;
+}
+
+@media (max-width: 992px) {
+  .product-image-wrapper {
+    min-height: 300px;
+  }
+
+  .product-image-wrapper img {
+    max-height: 350px;
+  }
+}

@@ -1,0 +1,22 @@
+<div class="cart-status">
+  <a routerLink="/cart-details" class="text-decoration-none">
+    <div class="d-flex align-items-center gap-3">
+      <div class="cart-icon-wrapper position-relative">
+        <i class="fas fa-shopping-cart fa-lg text-dark"></i>
+        @if(totalQuantity() > 0){
+        <span
+          class="badge bg-danger position-absolute top-0 start-100 translate-middle rounded-pill"
+        >
+          {{ totalQuantity() }}
+        </span>
+        }
+      </div>
+      <div class="cart-info d-none d-md-block">
+        <div class="text-muted small">Cart Total</div>
+        <div class="fw-bold text-dark">
+          {{ totalPrice().toFixed(2) | currency : 'USD' }}
+        </div>
+      </div>
+    </div>
+  </a>
+</div>
